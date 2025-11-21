@@ -1,0 +1,107 @@
+2025-11-13 13:07:00 | === REQUEST MASUK ===
+2025-11-13 13:07:00 | POST DATA: {"id_user":"1","nm_user":"priok gg","email":"andi@gmail.com","id_grup":"1","id_gudang":"1","password":""}
+2025-11-13 13:07:00 | ID USER: 1
+2025-11-13 13:07:00 | NM USER: priok gg
+2025-11-13 13:07:00 | EMAIL: andi@gmail.com
+2025-11-13 13:07:00 | ID GRUP: 1
+2025-11-13 13:07:00 | ID GUDANG: 1
+2025-11-13 13:07:00 | PASSWORD LEN: 0
+2025-11-13 13:07:00 | SQL: UPDATE tb_user SET 
+        nm_user = :nm_user,
+        email   = :email,
+        id_grup = :id_grup,
+        id_gudang = :id_gudang WHERE id_user = :id_user
+2025-11-13 13:07:00 | UPDATE STATUS: GAGAL
+2025-11-13 13:07:00 | PDO ERROR: ["42S02",1146,"Table 'pytuzdve_erp.tb_user' doesn't exist"]
+2025-11-13 13:08:08 | === REQUEST MASUK ===
+2025-11-13 13:08:08 | POST DATA: {"id_user":"1","nm_user":"priok gg","email":"andi@gmail.com","id_grup":"1","id_gudang":"1","password":""}
+2025-11-13 13:08:08 | ID USER: 1
+2025-11-13 13:08:08 | NM USER: priok gg
+2025-11-13 13:08:08 | EMAIL: andi@gmail.com
+2025-11-13 13:08:08 | ID GRUP: 1
+2025-11-13 13:08:08 | ID GUDANG: 1
+2025-11-13 13:08:08 | PASSWORD LEN: 0
+2025-11-13 13:08:08 | SQL: UPDATE user SET
+        nm_user = :nm_user,
+        email   = :email,
+        id_grup = :id_grup,
+        id_gudang = :id_gudang WHERE id_user = :id_user
+2025-11-13 13:08:08 | UPDATE STATUS: BERHASIL
+2025-11-13 13:09:03 | === REQUEST MASUK ===
+2025-11-13 13:09:03 | POST DATA: {"id_user":"1","nm_user":"gudang priok","email":"andi@gmail.com","id_grup":"2","id_gudang":"2","password":"123456"}
+2025-11-13 13:09:03 | ID USER: 1
+2025-11-13 13:09:03 | NM USER: gudang priok
+2025-11-13 13:09:03 | EMAIL: andi@gmail.com
+2025-11-13 13:09:03 | ID GRUP: 2
+2025-11-13 13:09:03 | ID GUDANG: 2
+2025-11-13 13:09:03 | PASSWORD LEN: 6
+2025-11-13 13:09:03 | SQL: UPDATE user SET
+        nm_user = :nm_user,
+        email   = :email,
+        id_grup = :id_grup,
+        id_gudang = :id_gudang, password = :password WHERE id_user = :id_user
+2025-11-13 13:09:03 | HASHED PASS: $2y$10$m0jnmq2HUD/mLLuCnJZ8TeHitU7QmMBDTZrulFHI18.R.M0ZNdw0G
+2025-11-13 13:09:03 | UPDATE STATUS: BERHASIL
+2025-11-13 13:11:01 | === REQUEST MASUK ===
+2025-11-13 13:11:01 | POST DATA: {"id_user":"1","nm_user":"gudang priok","email":"andi@gmail.com","id_grup":"1","id_gudang":"1","password":"0987"}
+2025-11-13 13:11:01 | ID USER: 1
+2025-11-13 13:11:01 | NM USER: gudang priok
+2025-11-13 13:11:01 | EMAIL: andi@gmail.com
+2025-11-13 13:11:01 | ID GRUP: 1
+2025-11-13 13:11:01 | ID GUDANG: 1
+2025-11-13 13:11:01 | PASSWORD LEN: 4
+2025-11-13 13:11:01 | SQL: UPDATE user SET
+        nm_user = :nm_user,
+        email   = :email,
+        id_grup = :id_grup,
+        id_gudang = :id_gudang, password = :password WHERE id_user = :id_user
+2025-11-13 13:11:02 | HASHED PASS: $2y$10$hHHONoiwV/lhdtvENKj0U.irWpfGTGEZfPT.Hijk9G5BTX5/5YCDK
+2025-11-13 13:11:02 | UPDATE STATUS: BERHASIL
+2025-11-13 13:18:57 | === REQUEST MASUK ===
+2025-11-13 13:18:57 | POST DATA: {"id_user":"1","nm_user":"priok andi","email":"andi@gmail.com","id_grup":"1","id_gudang":"1","password":""}
+2025-11-13 13:18:57 | ID USER: 1
+2025-11-13 13:18:57 | NM USER: priok andi
+2025-11-13 13:18:57 | EMAIL: andi@gmail.com
+2025-11-13 13:18:57 | ID GRUP: 1
+2025-11-13 13:18:57 | ID GUDANG: 1
+2025-11-13 13:18:57 | PASSWORD LEN: 0
+2025-11-13 13:18:57 | SQL: UPDATE user SET
+        nm_user = :nm_user,
+        email   = :email,
+        id_grup = :id_grup,
+        id_gudang = :id_gudang WHERE id_user = :id_user
+2025-11-13 13:18:57 | UPDATE STATUS: BERHASIL
+2025-11-13 13:19:16 | === REQUEST MASUK ===
+2025-11-13 13:19:16 | POST DATA: {"id_user":"1","nm_user":"priok","email":"andi@gmail.com","id_grup":"1","id_gudang":"1","password":""}
+2025-11-13 13:19:16 | ID USER: 1
+2025-11-13 13:19:16 | NM USER: priok
+2025-11-13 13:19:16 | EMAIL: andi@gmail.com
+2025-11-13 13:19:16 | ID GRUP: 1
+2025-11-13 13:19:16 | ID GUDANG: 1
+2025-11-13 13:19:16 | PASSWORD LEN: 0
+2025-11-13 13:19:16 | SQL: UPDATE user SET
+        nm_user = :nm_user,
+        email   = :email,
+        id_grup = :id_grup,
+        id_gudang = :id_gudang WHERE id_user = :id_user
+2025-11-13 13:19:16 | UPDATE STATUS: BERHASIL
+2025-11-13 14:06:34 | === REQUEST MASUK ===
+2025-11-13 14:06:34 | DATA: ["","","","","",""]
+2025-11-13 14:06:34 | ERROR: data_tidak_lengkap
+2025-11-13 14:06:52 | === REQUEST MASUK ===
+2025-11-13 14:06:52 | DATA: ["6","juan galager","juan@gmail.com","2","2",""]
+2025-11-13 14:06:52 | SQL: UPDATE user SET
+                nm_user   = :nm_user,
+                email     = :email,
+                id_grup   = :id_grup,
+                id_gudang = :id_gudang WHERE id_user = :id_user
+2025-11-13 14:06:52 | UPDATE: BERHASIL
+2025-11-17 02:13:35 | === REQUEST MASUK ===
+2025-11-17 02:13:35 | DATA: ["6","juan galager","juan@gmail.com","2","2","123"]
+2025-11-17 02:13:35 | SQL: UPDATE user SET
+                nm_user   = :nm_user,
+                email     = :email,
+                id_grup   = :id_grup,
+                id_gudang = :id_gudang, password = :password WHERE id_user = :id_user
+2025-11-17 02:13:35 | HASHED PASS: $2y$10$nUP/O4T2kQQhiHG8/5dK8uI/P3QH.BLaFuL5mUpmqaZOuJe00TR1W
+2025-11-17 02:13:35 | UPDATE: BERHASIL

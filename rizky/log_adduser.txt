@@ -1,0 +1,4 @@
+2025-11-13 13:50:05 | Input: {"nm_user":"kades","email":"kades@gmail.com","password":"super123","id_grup":"2","id_gudang":"2"}
+2025-11-13 13:50:05 | Berhasil insert user baru: kades
+2025-11-13 14:01:36 | GAGAL: field kosong
+2025-11-13 14:02:06 | BERHASIL: Insert user juan

@@ -1,0 +1,120 @@
+[07-Nov-2025 03:51:40 UTC] PHP Warning:  require_once(lib/koneksi.php): failed to open stream: No such file or directory in /home/pytuzdve/public_html/api-erp/rizky/barangkeluar.php on line 2
+[07-Nov-2025 03:51:40 UTC] PHP Fatal error:  require_once(): Failed opening required 'lib/koneksi.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/pytuzdve/public_html/api-erp/rizky/barangkeluar.php on line 2
+[07-Nov-2025 03:52:22 UTC] PHP Warning:  require_once(lib/koneksi.php): failed to open stream: No such file or directory in /home/pytuzdve/public_html/api-erp/rizky/barangkeluar.php on line 4
+[07-Nov-2025 03:52:22 UTC] PHP Fatal error:  require_once(): Failed opening required 'lib/koneksi.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/pytuzdve/public_html/api-erp/rizky/barangkeluar.php on line 4
+[07-Nov-2025 03:53:30 UTC] PHP Notice:  Undefined variable: conn in /home/pytuzdve/public_html/api-erp/rizky/barangkeluar.php on line 7
+[07-Nov-2025 03:53:30 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/pytuzdve/public_html/api-erp/rizky/models/BarangKeluarModel.php on line 16
+[07-Nov-2025 03:53:30 UTC] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, null given in /home/pytuzdve/public_html/api-erp/rizky/models/BarangKeluarModel.php on line 19
+[07-Nov-2025 03:53:30 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/pytuzdve/public_html/api-erp/rizky/barangkeluar.php:7) in /home/pytuzdve/public_html/api-erp/rizky/controllers/BarangKeluarController.php on line 13
+[09-Nov-2025 14:33:39 UTC] PHP Warning:  require_once(../models/ProdukModel.php): failed to open stream: No such file or directory in /home/pytuzdve/public_html/api-erp/rizky/controllers/ProdukController.php on line 2
+[09-Nov-2025 14:33:39 UTC] PHP Fatal error:  require_once(): Failed opening required '../models/ProdukModel.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/pytuzdve/public_html/api-erp/rizky/controllers/ProdukController.php on line 2
+[09-Nov-2025 14:37:28 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/pytuzdve/public_html/api-erp/rizky/models/ProdukModel.php on line 11
+[09-Nov-2025 14:37:30 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/pytuzdve/public_html/api-erp/rizky/models/ProdukModel.php on line 11
+[09-Nov-2025 14:37:31 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/pytuzdve/public_html/api-erp/rizky/models/ProdukModel.php on line 11
+[09-Nov-2025 14:37:32 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/pytuzdve/public_html/api-erp/rizky/models/ProdukModel.php on line 11
+[09-Nov-2025 14:37:32 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/pytuzdve/public_html/api-erp/rizky/models/ProdukModel.php on line 11
+[09-Nov-2025 14:37:32 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/pytuzdve/public_html/api-erp/rizky/models/ProdukModel.php on line 11
+[09-Nov-2025 14:37:32 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/pytuzdve/public_html/api-erp/rizky/models/ProdukModel.php on line 11
+[09-Nov-2025 14:39:36 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/pytuzdve/public_html/api-erp/rizky/models/ProdukModel.php on line 7
+[09-Nov-2025 14:39:36 UTC] PHP Warning:  mysqli_error() expects parameter 1 to be mysqli, null given in /home/pytuzdve/public_html/api-erp/rizky/models/ProdukModel.php on line 10
+[09-Nov-2025 14:39:36 UTC] Query error: 
+[09-Nov-2025 14:39:36 UTC] Tidak ada hasil dari query.
+[09-Nov-2025 14:39:39 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/pytuzdve/public_html/api-erp/rizky/models/ProdukModel.php on line 7
+[09-Nov-2025 14:39:39 UTC] PHP Warning:  mysqli_error() expects parameter 1 to be mysqli, null given in /home/pytuzdve/public_html/api-erp/rizky/models/ProdukModel.php on line 10
+[09-Nov-2025 14:39:39 UTC] Query error: 
+[09-Nov-2025 14:39:39 UTC] Tidak ada hasil dari query.
+[09-Nov-2025 14:39:40 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/pytuzdve/public_html/api-erp/rizky/models/ProdukModel.php on line 7
+[09-Nov-2025 14:39:40 UTC] PHP Warning:  mysqli_error() expects parameter 1 to be mysqli, null given in /home/pytuzdve/public_html/api-erp/rizky/models/ProdukModel.php on line 10
+[09-Nov-2025 14:39:40 UTC] Query error: 
+[09-Nov-2025 14:39:40 UTC] Tidak ada hasil dari query.
+[11-Nov-2025 16:01:25 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/pytuzdve/public_html/api-erp/rizky/simpan_barang_keluar.php on line 28
+[11-Nov-2025 16:01:25 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/pytuzdve/public_html/api-erp/rizky/simpan_barang_keluar.php on line 31
+[11-Nov-2025 16:01:25 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/pytuzdve/public_html/api-erp/rizky/simpan_barang_keluar.php on line 50
+[11-Nov-2025 16:01:44 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/pytuzdve/public_html/api-erp/rizky/simpan_barang_keluar.php on line 28
+[11-Nov-2025 16:01:44 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/pytuzdve/public_html/api-erp/rizky/simpan_barang_keluar.php on line 31
+[11-Nov-2025 16:01:44 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/pytuzdve/public_html/api-erp/rizky/simpan_barang_keluar.php on line 50
+[11-Nov-2025 16:01:56 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/pytuzdve/public_html/api-erp/rizky/simpan_barang_keluar.php on line 28
+[11-Nov-2025 16:01:56 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/pytuzdve/public_html/api-erp/rizky/simpan_barang_keluar.php on line 31
+[11-Nov-2025 16:01:56 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/pytuzdve/public_html/api-erp/rizky/simpan_barang_keluar.php on line 50
+[11-Nov-2025 16:04:49 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/pytuzdve/public_html/api-erp/rizky/simpan_barang_keluar.php on line 28
+[11-Nov-2025 16:04:49 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/pytuzdve/public_html/api-erp/rizky/simpan_barang_keluar.php on line 31
+[11-Nov-2025 16:04:49 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/pytuzdve/public_html/api-erp/rizky/simpan_barang_keluar.php on line 50
+[11-Nov-2025 16:04:49 UTC] PHP Warning:  mysqli_error() expects parameter 1 to be mysqli, null given in /home/pytuzdve/public_html/api-erp/rizky/simpan_barang_keluar.php on line 53
+[11-Nov-2025 16:08:23 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/pytuzdve/public_html/api-erp/rizky/simpan_barang_keluar.php on line 34
+[11-Nov-2025 16:08:23 UTC] PHP Warning:  mysqli_error() expects parameter 1 to be mysqli, null given in /home/pytuzdve/public_html/api-erp/rizky/simpan_barang_keluar.php on line 38
+[11-Nov-2025 16:09:36 UTC] PHP Notice:  Undefined variable: conn in /home/pytuzdve/public_html/api-erp/rizky/simpan_barang_keluar.php on line 36
+[11-Nov-2025 16:09:36 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/pytuzdve/public_html/api-erp/rizky/simpan_barang_keluar.php on line 37
+[11-Nov-2025 16:09:36 UTC] PHP Notice:  Undefined variable: conn in /home/pytuzdve/public_html/api-erp/rizky/simpan_barang_keluar.php on line 41
+[11-Nov-2025 16:09:36 UTC] PHP Warning:  mysqli_error() expects parameter 1 to be mysqli, null given in /home/pytuzdve/public_html/api-erp/rizky/simpan_barang_keluar.php on line 41
+[11-Nov-2025 16:12:24 UTC] PHP Notice:  Undefined variable: conn in /home/pytuzdve/public_html/api-erp/rizky/simpan_barang_keluar.php on line 28
+[11-Nov-2025 16:12:24 UTC] PHP Warning:  mysqli_real_escape_string() expects parameter 1 to be mysqli, null given in /home/pytuzdve/public_html/api-erp/rizky/simpan_barang_keluar.php on line 28
+[11-Nov-2025 16:12:24 UTC] PHP Notice:  Undefined variable: conn in /home/pytuzdve/public_html/api-erp/rizky/simpan_barang_keluar.php on line 29
+[11-Nov-2025 16:12:24 UTC] PHP Warning:  mysqli_real_escape_string() expects parameter 1 to be mysqli, null given in /home/pytuzdve/public_html/api-erp/rizky/simpan_barang_keluar.php on line 29
+[11-Nov-2025 16:12:24 UTC] PHP Notice:  Undefined variable: conn in /home/pytuzdve/public_html/api-erp/rizky/simpan_barang_keluar.php on line 33
+[11-Nov-2025 16:12:24 UTC] PHP Warning:  mysqli_real_escape_string() expects parameter 1 to be mysqli, null given in /home/pytuzdve/public_html/api-erp/rizky/simpan_barang_keluar.php on line 33
+[11-Nov-2025 16:12:24 UTC] PHP Notice:  Undefined variable: conn in /home/pytuzdve/public_html/api-erp/rizky/simpan_barang_keluar.php on line 43
+[11-Nov-2025 16:12:24 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/pytuzdve/public_html/api-erp/rizky/simpan_barang_keluar.php on line 46
+[11-Nov-2025 16:12:24 UTC] PHP Notice:  Undefined variable: conn in /home/pytuzdve/public_html/api-erp/rizky/simpan_barang_keluar.php on line 53
+[11-Nov-2025 16:12:24 UTC] PHP Warning:  mysqli_error() expects parameter 1 to be mysqli, null given in /home/pytuzdve/public_html/api-erp/rizky/simpan_barang_keluar.php on line 53
+[11-Nov-2025 16:30:24 UTC] PHP Warning:  require_once(../models/AddTransaksiModel.php): failed to open stream: No such file or directory in /home/pytuzdve/public_html/api-erp/rizky/controllers/AddTransaksiController.php on line 2
+[11-Nov-2025 16:30:24 UTC] PHP Fatal error:  require_once(): Failed opening required '../models/AddTransaksiModel.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/pytuzdve/public_html/api-erp/rizky/controllers/AddTransaksiController.php on line 2
+[11-Nov-2025 16:33:06 UTC] PHP Warning:  require_once(../models/AddTransaksiModel.php): failed to open stream: No such file or directory in /home/pytuzdve/public_html/api-erp/rizky/controllers/AddTransaksiController.php on line 2
+[11-Nov-2025 16:33:06 UTC] PHP Fatal error:  require_once(): Failed opening required '../models/AddTransaksiModel.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/pytuzdve/public_html/api-erp/rizky/controllers/AddTransaksiController.php on line 2
+[11-Nov-2025 16:33:10 UTC] PHP Warning:  require_once(../models/AddTransaksiModel.php): failed to open stream: No such file or directory in /home/pytuzdve/public_html/api-erp/rizky/controllers/AddTransaksiController.php on line 2
+[11-Nov-2025 16:33:10 UTC] PHP Fatal error:  require_once(): Failed opening required '../models/AddTransaksiModel.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/pytuzdve/public_html/api-erp/rizky/controllers/AddTransaksiController.php on line 2
+[11-Nov-2025 16:35:28 UTC] PHP Warning:  require_once(../../lib/koneksi.php): failed to open stream: No such file or directory in /home/pytuzdve/public_html/api-erp/rizky/models/AddTransaksiModel.php on line 2
+[11-Nov-2025 16:35:28 UTC] PHP Fatal error:  require_once(): Failed opening required '../../lib/koneksi.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/pytuzdve/public_html/api-erp/rizky/models/AddTransaksiModel.php on line 2
+[11-Nov-2025 16:35:29 UTC] PHP Warning:  require_once(../../lib/koneksi.php): failed to open stream: No such file or directory in /home/pytuzdve/public_html/api-erp/rizky/models/AddTransaksiModel.php on line 2
+[11-Nov-2025 16:35:29 UTC] PHP Fatal error:  require_once(): Failed opening required '../../lib/koneksi.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/pytuzdve/public_html/api-erp/rizky/models/AddTransaksiModel.php on line 2
+[12-Nov-2025 09:27:03 UTC] === Proses item: {"id_produk":"16","qty":20,"harga":320000,"total":6400000}
+[12-Nov-2025 09:27:03 UTC] Cek stok ID 16: hasil = false
+[12-Nov-2025 09:27:03 UTC] ERROR: Produk dengan ID 16 tidak ditemukan di tb_produk
+[12-Nov-2025 09:31:30 UTC] === Proses item: {"id_produk":"16","qty":25,"harga":320000,"total":8000000}
+[12-Nov-2025 09:31:30 UTC] Cek qty ID 16: hasil = '60'
+[12-Nov-2025 09:31:30 UTC] Qty produk 16 dikurangi sebanyak 25
+[12-Nov-2025 09:31:30 UTC] === Semua detail barang keluar untuk 2511120006 berhasil diproses ===
+[12-Nov-2025 09:53:13 UTC] PHP Warning:  require_once(/home/pytuzdve/public_html/api-erp/rizky/../../lib/koneksi.php): failed to open stream: No such file or directory in /home/pytuzdve/public_html/api-erp/rizky/listuser.php on line 3
+[12-Nov-2025 09:53:13 UTC] PHP Fatal error:  require_once(): Failed opening required '/home/pytuzdve/public_html/api-erp/rizky/../../lib/koneksi.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/pytuzdve/public_html/api-erp/rizky/listuser.php on line 3
+[13-Nov-2025 13:56:57 UTC] PHP Warning:  require_once(../models/AddUserModel.php): failed to open stream: No such file or directory in /home/pytuzdve/public_html/api-erp/rizky/controllers/AddUserController.php on line 2
+[13-Nov-2025 13:56:57 UTC] PHP Fatal error:  require_once(): Failed opening required '../models/AddUserModel.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/pytuzdve/public_html/api-erp/rizky/controllers/AddUserController.php on line 2
+[13-Nov-2025 13:57:08 UTC] PHP Warning:  require_once(../models/AddUserModel.php): failed to open stream: No such file or directory in /home/pytuzdve/public_html/api-erp/rizky/controllers/AddUserController.php on line 2
+[13-Nov-2025 13:57:08 UTC] PHP Fatal error:  require_once(): Failed opening required '../models/AddUserModel.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/pytuzdve/public_html/api-erp/rizky/controllers/AddUserController.php on line 2
+[17-Nov-2025 04:17:46 UTC] === Proses item: {"id_produk":"19","qty":30,"harga":8000,"total":240000}
+[17-Nov-2025 04:17:46 UTC] Cek qty ID 19: hasil = '500'
+[17-Nov-2025 04:17:46 UTC] Qty produk 19 dikurangi sebanyak 30
+[17-Nov-2025 04:17:46 UTC] === Semua detail barang keluar untuk 2511170007 berhasil diproses ===
+[17-Nov-2025 06:01:11 UTC] === Proses item: {"id_produk":"24","qty":60,"harga":15500,"total":930000}
+[17-Nov-2025 06:01:11 UTC] Cek qty ID 24: hasil = '2279'
+[17-Nov-2025 06:01:11 UTC] Qty produk 24 dikurangi sebanyak 60
+[17-Nov-2025 06:01:11 UTC] === Proses item: {"id_produk":"17","qty":60,"harga":30000,"total":1800000}
+[17-Nov-2025 06:01:11 UTC] Cek qty ID 17: hasil = '140'
+[17-Nov-2025 06:01:11 UTC] Qty produk 17 dikurangi sebanyak 60
+[17-Nov-2025 06:01:11 UTC] === Proses item: {"id_produk":"7","qty":30,"harga":120000,"total":3600000}
+[17-Nov-2025 06:01:11 UTC] Cek qty ID 7: hasil = '264'
+[17-Nov-2025 06:01:11 UTC] Qty produk 7 dikurangi sebanyak 30
+[17-Nov-2025 06:01:11 UTC] === Semua detail barang keluar untuk 2511170008 berhasil diproses ===
+[20-Nov-2025 00:29:11 UTC] === Proses item: {"id_produk":"10","qty":5,"harga":90000,"total":450000}
+[20-Nov-2025 00:29:11 UTC] Cek qty ID 10: hasil = '5806'
+[20-Nov-2025 00:29:11 UTC] Qty produk 10 dikurangi sebanyak 5
+[20-Nov-2025 00:29:11 UTC] === Proses item: {"id_produk":"12","qty":10,"harga":60000,"total":600000}
+[20-Nov-2025 00:29:11 UTC] Cek qty ID 12: hasil = '2218'
+[20-Nov-2025 00:29:11 UTC] Qty produk 12 dikurangi sebanyak 10
+[20-Nov-2025 00:29:11 UTC] === Semua detail barang keluar untuk 2511200009 berhasil diproses ===
+[20-Nov-2025 01:17:41 UTC] === Proses item: {"id_produk":"6","qty":10,"harga":5000,"total":50000}
+[20-Nov-2025 01:17:41 UTC] Cek qty ID 6: hasil = '10'
+[20-Nov-2025 01:17:41 UTC] Qty produk 6 dikurangi sebanyak 10
+[20-Nov-2025 01:17:41 UTC] === Proses item: {"id_produk":"15","qty":20,"harga":45000,"total":900000}
+[20-Nov-2025 01:17:41 UTC] Cek qty ID 15: hasil = '120'
+[20-Nov-2025 01:17:41 UTC] Qty produk 15 dikurangi sebanyak 20
+[20-Nov-2025 01:17:41 UTC] === Semua detail barang keluar untuk 2511200010 berhasil diproses ===
+[20-Nov-2025 01:26:39 UTC] === Proses item: {"id_produk":"11","qty":50,"harga":75000,"total":3750000}
+[20-Nov-2025 01:26:39 UTC] Cek qty ID 11: hasil = '300'
+[20-Nov-2025 01:26:39 UTC] Qty produk 11 dikurangi sebanyak 50
+[20-Nov-2025 01:26:39 UTC] === Proses item: {"id_produk":"22","qty":15,"harga":65000,"total":975000}
+[20-Nov-2025 01:26:39 UTC] Cek qty ID 22: hasil = '110'
+[20-Nov-2025 01:26:39 UTC] Qty produk 22 dikurangi sebanyak 15
+[20-Nov-2025 01:26:39 UTC] === Semua detail barang keluar untuk 2511200011 berhasil diproses ===
+[20-Nov-2025 01:28:40 UTC] === Proses item: {"id_produk":"13","qty":20,"harga":150000,"total":3000000}
+[20-Nov-2025 01:28:40 UTC] Cek qty ID 13: hasil = '83'
+[20-Nov-2025 01:28:40 UTC] Qty produk 13 dikurangi sebanyak 20
+[20-Nov-2025 01:28:40 UTC] === Semua detail barang keluar untuk 2511200012 berhasil diproses ===
